@@ -1,0 +1,1 @@
+You can find thesis, poster and article about the torch-conv-ner here https://github.com/sld/masters-reports
