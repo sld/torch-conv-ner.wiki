@@ -1,1 +1,1 @@
-Welcome to the torch-conv-ner wiki!
+https://github.com/sld/torch-conv-ner/wiki/Thesis,-poster-and-article
